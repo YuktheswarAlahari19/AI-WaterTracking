@@ -1,0 +1,25 @@
+#LLM & AI Agent Frameworks
+openai
+llama-index
+langchain
+langchain-openai
+langchain-ollama
+
+#Backend(API)
+fastapi
+uvicorn
+
+
+#Database
+sqlalchemy
+
+#Streamlit
+streamlit
+
+#dotenv
+python-dotenv
+
+#pandas
+pandas
+
+numpy
