@@ -26,8 +26,7 @@ OLLAMA_BASE_URL=http://localhost:11434
 ## Services
 
 - **Dashboard**: http://localhost:8501 (Streamlit)
-- **API**: http://localhost:8001 (FastAPI)
-- **Ollama**: http://localhost:11434 (Local LLM)
+- **API**: http://localhost:8001/docs (FastAPI)
 
 ## Commands
 
